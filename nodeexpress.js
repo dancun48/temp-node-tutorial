@@ -42,3 +42,29 @@
 //manual approach - create package.json in the root, create properties etc.
 //npm init - step-by-step - press Enter to skip
 //npm init -y (everything default)
+
+
+//------read more----
+// 1. package json
+// 2. event loops
+
+//---EVENTS-------
+// most basic syntax with 'on' and 'emitter' methods
+
+//----STREAMS------
+// 1. writeable - write data sequentially
+// 2. readable - read data sequentally
+// 3. duplex - writeable & readable sequentially
+// 4. transform - change where and how data is written and or read
+
+// --------how the web server works----------
+
+//request message - what the user asks from the server => method, url
+// GET    = read data
+// POST   = insert data
+// PUT    = update data
+// DELETE = delete data
+
+// header - optional general information about the webpage
+// body   - optional aka payload
+// status code and text i.e. 200 => OK
